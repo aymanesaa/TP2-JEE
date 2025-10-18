@@ -1,0 +1,15 @@
+<%@ page import="java.lang.Integer" %>
+<%
+    Integer count = (Integer) session.getAttribute("count");
+    if (count == null) {
+        count = 0;
+    }
+    count++;
+    session.setAttribute("count", count);
+%>
+
+<div>
+    <h1>this is the header</h1>
+    <p>we've seen this many visits so far : <%= count %></p>
+</div>
+<hr>
